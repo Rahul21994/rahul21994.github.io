@@ -1,0 +1,434 @@
+{
+  "generatedAt": "2026-12-05T13:39:09.783Z",
+  "origin": "https://www.goswamirehab.com",
+  "runCountPerRoute": 2,
+  "routes": [
+    {
+      "path": "/",
+      "scores": {
+        "performance": {
+          "runs": [
+            75,
+            98
+          ],
+          "median": 86.5,
+          "min": 75,
+          "max": 98
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1908.917,
+            1904.1695
+          ],
+          "median": 1906.5
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            2989.834,
+            1904.1695
+          ],
+          "median": 2447
+        },
+        "total-blocking-time": {
+          "runs": [
+            731,
+            68
+          ],
+          "median": 399.5
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0.00606479875757557,
+            0.00606479875757557
+          ],
+          "median": 0
+        }
+      }
+    },
+    {
+      "path": "/teleconsultation/",
+      "scores": {
+        "performance": {
+          "runs": [
+            98,
+            90
+          ],
+          "median": 94,
+          "min": 90,
+          "max": 98
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1571.6855,
+            1330.1275
+          ],
+          "median": 1450.9
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            2096.6855,
+            3450.6724999999997
+          ],
+          "median": 2773.7
+        },
+        "total-blocking-time": {
+          "runs": [
+            37.99999999999977,
+            38.5
+          ],
+          "median": 38.2
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0,
+            0
+          ],
+          "median": 0
+        }
+      }
+    },
+    {
+      "path": "/enterprise/",
+      "scores": {
+        "performance": {
+          "runs": [
+            98,
+            97
+          ],
+          "median": 97.5,
+          "min": 97,
+          "max": 98
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1826.074,
+            1909.313
+          ],
+          "median": 1867.7
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            1826.074,
+            2238.313
+          ],
+          "median": 2032.2
+        },
+        "total-blocking-time": {
+          "runs": [
+            34.5,
+            33.5
+          ],
+          "median": 34
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0.0337252589947218,
+            0
+          ],
+          "median": 0
+        }
+      }
+    },
+    {
+      "path": "/journal/",
+      "scores": {
+        "performance": {
+          "runs": [
+            98,
+            92
+          ],
+          "median": 95,
+          "min": 92,
+          "max": 98
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1731.8975,
+            2394.2749999999996
+          ],
+          "median": 2063.1
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            1731.8975,
+            2769.2749999999996
+          ],
+          "median": 2250.6
+        },
+        "total-blocking-time": {
+          "runs": [
+            35.5,
+            37
+          ],
+          "median": 36.3
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0.00005624605971195797,
+            0
+          ],
+          "median": 0
+        }
+      }
+    },
+    {
+      "path": "/reviews/",
+      "scores": {
+        "performance": {
+          "runs": [
+            97,
+            99
+          ],
+          "median": 98,
+          "min": 97,
+          "max": 99
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1834.074,
+            1290.903
+          ],
+          "median": 1562.5
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            1834.074,
+            1665.903
+          ],
+          "median": 1750
+        },
+        "total-blocking-time": {
+          "runs": [
+            35,
+            37.5
+          ],
+          "median": 36.3
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0.059091160468911816,
+            0.00014190519652099485
+          ],
+          "median": 0
+        }
+      }
+    },
+    {
+      "path": "/journal/home-physiotherapy-after-a-fall-older-adults/",
+      "scores": {
+        "performance": {
+          "runs": [
+            98,
+            98
+          ],
+          "median": 98,
+          "min": 98,
+          "max": 98
+        },
+        "accessibility": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "best-practices": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        },
+        "seo": {
+          "runs": [
+            100,
+            100
+          ],
+          "median": 100,
+          "min": 100,
+          "max": 100
+        }
+      },
+      "metrics": {
+        "first-contentful-paint": {
+          "runs": [
+            1884.3229999999999,
+            1582.7595000000001
+          ],
+          "median": 1733.5
+        },
+        "largest-contentful-paint": {
+          "runs": [
+            1884.3229999999999,
+            1807.7595000000001
+          ],
+          "median": 1846
+        },
+        "total-blocking-time": {
+          "runs": [
+            36.5,
+            38
+          ],
+          "median": 37.3
+        },
+        "cumulative-layout-shift": {
+          "runs": [
+            0.0005351402633247295,
+            0
+          ],
+          "median": 0
+        }
+      }
+    }
+  ],
+  "failures": []
+}
