@@ -1,7 +1,5 @@
-name: Weekly SEO and Search Console checks
+name: On-demand SEO and Search Console checks
 on:
-  schedule:
-    - cron: '30 3 * * 1'
   workflow_dispatch:
 permissions:
   contents: read
@@ -39,14 +37,26 @@ jobs:
         id: lighthouse
         continue-on-error: true
         run: node scripts/weekly-mobile-lighthouse.mjs
-      - name: Upload generated reports
+      - name: Summarize transient reports
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: weekly-reports
-          path: reports/*.json
-          if-no-files-found: ignore
-          retention-days: 3
+        run: |
+          node --input-type=module <<'NODE'
+          import { existsSync, readFileSync } from 'node:fs';
+          const items = [
+            ['Search Console', 'reports/search-console-weekly.json'],
+            ['Live SEO audit', 'reports/weekly-live-seo-audit.json'],
+            ['Mobile Lighthouse', 'reports/weekly-mobile-lighthouse.json'],
+          ];
+          for (const [title, file] of items) {
+            console.log(`## ${title}`);
+            if (!existsSync(file)) { console.log('No report generated.\n'); continue; }
+            const report = JSON.parse(readFileSync(file, 'utf8'));
+            if (report.inspections) console.log(`Inspected URLs: ${report.inspectedUrlCount}; coverage: ${JSON.stringify(report.statusCounts)}`);
+            else if ('failureCount' in report) console.log(`Inspected URLs: ${report.inspectedUrlCount}; failed checks: ${report.failureCount}; schema findings: ${report.schemaPolicyFindingCount}`);
+            else console.log(`Routes: ${report.routes?.length ?? 0}; failed Lighthouse runs: ${report.failures?.length ?? 0}`);
+            console.log('');
+          }
+          NODE
       - name: Mark incomplete checks as failed
         if: always()
         env:
@@ -57,34 +67,4 @@ jobs:
           if [ "$GSC_OUTCOME" != 'success' ] || [ "$LIVE_AUDIT_OUTCOME" != 'success' ] || [ "$LIGHTHOUSE_OUTCOME" != 'success' ]; then
             echo 'One or more checks failed; inspect the reports and step logs.' >&2
             exit 1
-          fi
-  publish_reports:
-    if: always()
-    needs: checks
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: write
-    steps:
-      - name: Check out report repository
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - name: Download generated reports
-        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
-        with:
-          name: weekly-reports
-          path: reports
-          merge-multiple: true
-        continue-on-error: true
-      - name: Commit reports with write-only job permissions
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for report in reports/search-console-weekly.json reports/weekly-live-seo-audit.json reports/weekly-mobile-lighthouse.json; do
-            if [ -f "$report" ]; then git add "$report"; fi
-          done
-          if git diff --cached --quiet; then
-            echo 'No report changes to commit.'
-          else
-            git commit -m 'Update weekly SEO and Search Console reports'
-            git push origin HEAD:main
           fi
